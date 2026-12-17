@@ -1,0 +1,35 @@
+{
+  "id": "env-key-diff",
+  "name": "Env Key Diff",
+  "version": "1.0.0",
+  "type": "tool",
+  "description": "Compare two .env files by key name only. Reports keys missing from either side, duplicate keys, and malformed lines without ever returning values. 只比较键名，不返回任何值。",
+  "description_i18n": {
+    "zh-CN": "比较两个 .env 文件的键名差异：报告缺失键、多余键、重复键和格式异常行，绝不返回任何值。",
+    "en-US": "Compare two .env files by key name only; report missing, extra, duplicate and malformed keys without returning values."
+  },
+  "author": "deli1688",
+  "entry": {
+    "backend": "main.py"
+  },
+  "sdk": {
+    "version": "1.2.0",
+    "capabilities": [
+      "tools",
+      "resources"
+    ]
+  },
+  "qwenpaw_version": {
+    "min": "2.3.1"
+  },
+  "meta": {
+    "tools": [
+      {
+        "name": "env_key_diff",
+        "description": "Compare two .env files by key name only; never returns values.",
+        "icon": "🔐",
+        "requires_config": false
+      }
+    ]
+  }
+}
